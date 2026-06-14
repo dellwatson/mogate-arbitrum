@@ -1,0 +1,7 @@
+[submodule "programmable-commerce-evm"]
+	path = programmable-commerce-evm
+	url = https://github.com/dellwatson/Mogate-commerce-code-EVM.git
+[submodule "giftcards-evm"]
+	path = giftcards-evm
+	url = https://github.com/dellwatson/moga-mogate-FHENIX.git
+	branch = next
